@@ -16,7 +16,7 @@ source:
   sha256: b2fe5853d2f68efbc2da9a402a72e2d3ae53dd350e4604f0e4e904ff60b68394
 
 build:
-  number: 0
+  number: 1
   skip: true  # [osx]
   ignore_run_exports:
     - dpcpp-cpp-rt
@@ -92,7 +92,7 @@ outputs:
     script: {{ "bld.bat" if win else "build.sh" }}
     version: {{ unitrace_version }}
     build:
-      number: 2
+      number: 3
       ignore_run_exports_from:
         - level-zero-devel
       # TODO: does unitrace work on windows?
