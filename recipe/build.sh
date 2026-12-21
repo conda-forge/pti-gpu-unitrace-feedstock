@@ -5,12 +5,15 @@ set -euxo pipefail
 if [ "$PKG_NAME" == "pti-gpu-unitrace" ]; then
     SRC_DIR=./tools/unitrace
     BLD_DIR=./tools/unitrace/build
-    CMAKE_ARGS=()
+    CMAKE_ARGS=(
+        "-DUNITRACE_COMMIT_HASH=${UNITRACE_COMMIT_HASH:?must be set in meta.yaml}"
+    )
 else
     SRC_DIR=./sdk
     BLD_DIR=./sdk/build
     CMAKE_ARGS=(
         "-DBUILD_TESTING=OFF"
+        "-DPTI_COMMIT_HASH=${PTI_COMMIT_HASH:?must be set in meta.yaml}"
     )
 fi
 
