@@ -10,7 +10,5 @@ cxx_compiler_version:
 - '2022'
 fmt:
 - '12.1'
-impi_devel:
-- 2021.19.0
 target_platform:
 - win-64
