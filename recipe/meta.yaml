@@ -176,7 +176,7 @@ about:
   home: https://github.com/intel/pti-gpu
   summary: 'Profiling Tools Interfaces for GPU'
   description: |
-    This is a PTI library for Intel(R) oneAPI applications.
+    Profiling library for Intel(R) oneAPI applications.
   license: MIT
   license_family: MIT
   license_file:
