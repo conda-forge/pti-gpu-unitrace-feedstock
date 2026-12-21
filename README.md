@@ -17,7 +17,7 @@ Development: https://github.com/intel/pti-gpu
 
 Documentation: https://github.com/intel/pti-gpu
 
-This a PTI library for Intel(R) oneAPI applications. 
+Profiling library for Intel(R) oneAPI applications.
 
 
 About intel-pti
