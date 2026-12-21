@@ -1,0 +1,11 @@
+--- a/tools/unitrace/cmake/FetchGit.cmake
++++ b/tools/unitrace/cmake/FetchGit.cmake
+@@ -90,7 +90,7 @@
+ # Set <out> to TRUE if <dir> is checked out at <commit>.
+ function(_unitrace_git_head dir commit out)
+   set(${out} FALSE PARENT_SCOPE)
+-  execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --verify "${commit}^{commit}"
++  execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --verify "${commit}^0"
+                   WORKING_DIRECTORY "${dir}" OUTPUT_VARIABLE expected
+                   OUTPUT_STRIP_TRAILING_WHITESPACE ERROR_QUIET RESULT_VARIABLE rc1)
+   execute_process(COMMAND "${GIT_EXECUTABLE}" rev-parse --verify HEAD

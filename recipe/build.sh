@@ -7,6 +7,7 @@ if [ "$PKG_NAME" == "pti-gpu-unitrace" ]; then
     BLD_DIR=./tools/unitrace/build
     CMAKE_ARGS=(
         "-DUNITRACE_COMMIT_HASH=${UNITRACE_COMMIT_HASH:?must be set in meta.yaml}"
+        "-DUNITRACE_INSTALL_MAN_PAGE=ON"
     )
 else
     SRC_DIR=./sdk
